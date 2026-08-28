@@ -1,0 +1,29 @@
+{
+  "name": "gemini-journal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google-cloud/secret-manager": "^6.3.0",
+    "@google/generative-ai": "^0.24.1",
+    "firebase": "^12.18.0",
+    "firebase-admin": "^13.10.0",
+    "lucide-react": "^1.35.0",
+    "next": "14.2.35",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "typescript": "^5"
+  }
+}
